@@ -15,6 +15,13 @@
 - Favorites Tab with persistent notes per user
 - Dark/Light Mode (full app + bottom tabs)
 - Logout (clears all persisted state)
+
+
+
+test@example.com , 1234
+demo@company.com , demo
+ali@haqqui.com , pass123
+user@react.com , abcd
  
 ## Setup & Run Instructions
 ```bash
