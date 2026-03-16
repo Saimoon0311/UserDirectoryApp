@@ -18,12 +18,7 @@ const LoginScreen = () => {
   const dispatch = useDispatch();
   const navigation = useNavigation();
 
-  // Single useSelector (safe - no order change)
-  const rememberedData = useSelector(state => ({
-    email: state.auth?.rememberedEmail || null,
-    password: state.auth?.rememberedPassword || null,
-  }));
-
+ 
   const [email, setEmail] = useState('');
   const [password, setPassword] = useState('');
   const [rememberMe, setRememberMe] = useState(true);
